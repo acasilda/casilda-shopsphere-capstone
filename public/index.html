@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSphere | Online Shopping</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>ShopSphere</h1>
+    <nav>
+      <a href="/" data-link>Home</a>
+      <a href="/cart" data-link>Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Discover Your Style</h2>
+      <p>Shop smart. Live better.</p>
+      <input id="search" type="search" placeholder="Search products...">
+    </section>
+
+    <section class="toolbar">
+      <select id="category">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+      <select id="sort">
+        <option value="default">Sort Products</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </section>
+
+    <section id="app">
+      <div id="products" class="products"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 ShopSphere. All rights reserved.</p>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
