@@ -1,0 +1,11 @@
+const products = [
+{id:"p101",name:"Studio Wireless Headphones",category:"Electronics",price:4299,rating:4.8,featured:true,description:"Immersive sound, soft ear cushions and a long-lasting battery for everyday listening.",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80"},
+{id:"p102",name:"Minimal Everyday Backpack",category:"Accessories",price:1899,rating:4.6,featured:true,description:"A clean, durable everyday backpack with practical storage for work and travel.",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"},
+{id:"p103",name:"Classic Ceramic Table Lamp",category:"Home",price:2499,rating:4.7,featured:true,description:"A warm, understated lamp that brings a calm glow to your reading corner.",image:"https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80"},
+{id:"p104",name:"Everyday Running Sneakers",category:"Fashion",price:3299,rating:4.5,featured:false,description:"Lightweight comfort and a versatile silhouette for active days.",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"},
+{id:"p105",name:"Smart Watch Series One",category:"Electronics",price:5999,rating:4.7,featured:true,description:"Keep track of activity, notifications and daily routines from your wrist.",image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80"},
+{id:"p106",name:"Soft Knit Throw Blanket",category:"Home",price:1599,rating:4.4,featured:false,description:"A cosy textured throw designed for relaxed evenings and comfortable spaces.",image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"},
+{id:"p107",name:"Leather Card Holder",category:"Accessories",price:999,rating:4.3,featured:false,description:"A compact card holder with a timeless look and everyday practicality.",image:"https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"},
+{id:"p108",name:"Modern Sunglasses",category:"Fashion",price:1399,rating:4.6,featured:false,description:"A lightweight frame that adds a polished finish to casual outfits.",image:"https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80"}
+];
+module.exports = { products };
